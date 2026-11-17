@@ -1,8 +1,8 @@
 {
   "name": "seo-article-writer-faq",
   "displayName": "Fully SEO optimized Article with FAQ's",
-  "description": "Write search-optimized articles with FAQ sections, meta tags, FAQPage schema and link suggestions — and audit existing articles for SEO.",
-  "version": "1.0.0",
+  "description": "Write fully SEO-optimized articles with FAQs using the MrGPTs GPT 'Fully SEO Optimized Article including FAQ's' (sign in with a free MrGPTs account), with a built-in writer as fallback, and audit existing articles for SEO.",
+  "version": "1.1.0",
   "author": {
     "name": "MrTalhaMTS"
   },
@@ -15,7 +15,9 @@
     "article",
     "faq",
     "schema",
-    "content-writing"
+    "content-writing",
+    "mrgpts",
+    "mcp"
   ],
   "icon": "./.claude-plugin/icon.svg"
 }

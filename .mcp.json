@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mrgpts": {
+      "type": "http",
+      "url": "https://mrgpts.com/mcp"
+    }
+  }
+}
