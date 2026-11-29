@@ -8,7 +8,7 @@ description: >
   (writer-gpt.com) for SEO modes such as Yoast SEO and Rank Math, saved SEO templates, and
   fast bulk article generation.
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # WriterGPT Modes and Bulk Articles
