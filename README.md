@@ -2,27 +2,10 @@
 
 Write search-optimized articles with FAQ sections — and audit existing ones.
 
-## Powered by MrGPTs
-
-The plugin connects to [MrGPTs](https://mrgpts.com) and writes with the GPT
-[Fully SEO Optimized Article including FAQ's](https://mrgpts.com/gpts/fully-seo-optimized-article-including-faqs):
-an outline table of 15+ headings, then a long-form article with an SEO title, meta
-description, H1–H6 headings, at least six FAQs and a conclusion.
-
-- The first time you use it, Claude asks you to sign in to MrGPTs. A free account works.
-- Each part of an article uses one message from your MrGPTs plan; long articles arrive in parts.
-- Every article is also saved to your MrGPTs chat history, so you can continue it on the site.
-- Not connected? The plugin falls back to its built-in writer below.
-
-You can also add the connection without the plugin: in Claude, go to **Settings → Connectors →
-Add custom connector** and enter `https://mrgpts.com/mcp`. In Claude Code:
-`claude mcp add --transport http mrgpts https://mrgpts.com/mcp`.
-
 ## Skills
 
 ### seo-article-writer
-Give it a focus keyword (plus optional audience, length, tone, website). With MrGPTs connected,
-the GPT writes the article. Without it, the built-in writer will:
+Give it a focus keyword (plus optional audience, length, tone, website). It will:
 
 1. Research the live search results (top pages, People Also Ask, related searches)
 2. Build an intent-matched outline that covers content gaps
@@ -60,8 +43,7 @@ Example prompts:
 
 ## Notes
 - Bulk articles and Yoast/Rank Math modes use the WriterGPT connection.
-- Article writing uses the MrGPTs connection when available; the built-in writer and the audit
-  use web search for research.
+- The article writer and the audit use web search for research.
 - Statistics are always sourced; the plugin never invents data or URLs.
 - FAQ schema is valid structured data, but Google currently shows FAQ rich results mainly
   for authoritative government and health sites, so a rich result isn't guaranteed.
