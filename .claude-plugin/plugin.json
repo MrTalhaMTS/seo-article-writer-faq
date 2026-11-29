@@ -1,8 +1,8 @@
 {
   "name": "seo-article-writer-faq",
   "displayName": "Fully SEO optimized Article with FAQ's",
-  "description": "Write fully SEO-optimized articles with FAQs, meta tags and FAQ schema, audit existing articles for SEO, and generate bulk articles in Yoast SEO and Rank Math modes with WriterGPT.",
-  "version": "1.3.0",
+  "description": "Write fully SEO-optimized articles with FAQs, meta tags and FAQ schema, and audit existing articles for SEO.",
+  "version": "1.4.0",
   "author": {
     "name": "MrTalhaMTS"
   },
@@ -16,9 +16,7 @@
     "faq",
     "schema",
     "content-writing",
-    "mcp",
-    "writergpt",
-    "bulk-articles"
+    "writergpt"
   ],
   "icon": "./.claude-plugin/icon.svg"
 }
