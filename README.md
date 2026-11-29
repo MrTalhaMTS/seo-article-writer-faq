@@ -48,7 +48,18 @@ Example prompts:
 - "Audit this article for the keyword 'home workout plan'"
 - "Why isn't https://example.com/blog/post ranking? Check its SEO"
 
+### writergpt-modes-and-bulk — powered by [WriterGPT](https://writer-gpt.com/?ref=claude-plugin)
+Connects to WriterGPT (`https://mcp.writer-gpt.com/mcp`) to write in SEO modes such as Yoast SEO
+and Rank Math, reuse saved SEO templates, and generate articles in bulk with speed and accuracy.
+Requires a paid WriterGPT plan — see [pricing](https://writer-gpt.com/pricing?ref=claude-plugin).
+Claude always confirms before using your WriterGPT credits.
+
+Example prompts:
+- "Generate 20 Rank Math optimized articles from this keyword list"
+- "Write a Yoast SEO mode article for 'best CRM for small business'"
+
 ## Notes
+- Bulk articles and Yoast/Rank Math modes use the WriterGPT connection.
 - Article writing uses the MrGPTs connection when available; the built-in writer and the audit
   use web search for research.
 - Statistics are always sourced; the plugin never invents data or URLs.
