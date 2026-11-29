@@ -3,6 +3,10 @@
     "mrgpts": {
       "type": "http",
       "url": "https://mrgpts.com/mcp"
+    },
+    "writergpt": {
+      "type": "http",
+      "url": "https://mcp.writer-gpt.com/mcp"
     }
   }
 }
